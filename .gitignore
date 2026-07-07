@@ -1,0 +1,23 @@
+# Environment
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Generated artifacts
+transcripts/
+recordings/
+reports/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
